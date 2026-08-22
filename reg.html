@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    background-color: rgba(210, 199, 204, 0.993);
+    border: solid;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: 4px;
+    margin: 4px;
+}
+h2{
+    padding-left: 150px;
+}
+    </style>
+</head>
+<header>
+    <h2>Registration Form :</h2>
+</header>
+
+<body>
+    <form>
+
+        <label for="name"> Name:</label>
+        <input id="name" type="text" placeholder="Enter Name" required><br>
+        <label for="email"> Email:</label>
+        <input id="email" type="email" required placeholder="Enter Email"><br>
+        <label for="phone">Phone:</label>
+        <input id="phone" type="number" required placeholder="Phone"><br>
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+            <option value="" disabled selected>select</option>
+            <option value="male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select><br>
+        <label for="password">Password:</label>
+        <input id="password" type="password" required placeholder="Enter Password"><br>
+        <input type="submit">
+
+
+    </form>
+    
+</body>
+
+</html>

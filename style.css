@@ -1,0 +1,8 @@
+header h1{
+    background-color: rgb(194, 239, 223);
+    border-style: solid;
+    border-radius: 10px;
+    width: 200px;
+    padding-left: 30px;
+    margin-left: 150px;
+}
